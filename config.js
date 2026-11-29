@@ -14,16 +14,14 @@ const CONFIG = {
   },
   course: {
     name: "CEGFC",
-    price: 1299,
+    price: 199,
     original_price: 40000,
     tagline: "India's Most Affordable Elite CAT Preparation",
     target_years: ["CAT 2026", "CAT 2027"],
     qr_timer_seconds: 300
   },
   coupons: {
-    "hymba99": 999,
-    "hymba11": 799,
-    "hymba399": 399
+    "hymba99": 99
   },
   reviews_folder: "images/reviews/",
   // ADD STUDENT REVIEW SCREENSHOT FILENAMES HERE

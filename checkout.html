@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Enroll — CAT Free Courses</title>
-  <meta name="description" content="Enroll in the Complete CAT Premium Course for ₹999. Secure UPI payment, instant Telegram access, lifetime course material.">
+  <meta name="description" content="Enroll in the Complete CAT Premium Course for ₹199, or ₹99 with coupon HYMBA99. Secure UPI payment, instant Telegram access, lifetime course material.">
 
   <link rel="canonical" href="https://catfreecourses.online/checkout.html">
   <meta name="robots" content="noindex, follow">
@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script src="config.js"></script>
+  <script src="config.js?v=2"></script>
 </head>
 <body>
 
@@ -211,7 +211,7 @@ const header = document.getElementById('site-header');
 window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 40));
 
 document.getElementById('cs-name').textContent = 'Complete CAT Premium Course';
-document.getElementById('cs-original').textContent = '₹' + (1299).toLocaleString('en-IN');
+document.getElementById('cs-original').textContent = '₹' + (199).toLocaleString('en-IN');
 document.getElementById('cs-current').textContent = '₹' + CONFIG.course.price;
 document.getElementById('pay-amount').textContent = CONFIG.course.price;
 document.getElementById('upi-display').textContent = CONFIG.upi.id;
