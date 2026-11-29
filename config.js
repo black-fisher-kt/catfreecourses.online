@@ -2,7 +2,7 @@ const CONFIG = {
   upi: {
     id: "hymba@ybl",
     name: "CFC CAT Course",
-    amount: 1999,
+    amount: 199,
     currency: "INR"
   },
   links: {
@@ -32,7 +32,7 @@ const CONFIG = {
   testimonials: [
     {
       name: "Rahul M.",
-      text: "Best decision I made. Complete course at 1999 is unreal. Lrdi are worth it.",
+      text: "Best decision I made. Complete course at 199 is unreal. Lrdi are worth it.",
       stars: 5
     },
     {
